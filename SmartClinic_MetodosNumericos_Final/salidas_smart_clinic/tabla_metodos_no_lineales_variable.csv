@@ -1,0 +1,3 @@
+metodo,mu_critica_pac_h_func,capacidad_total_pac_h,iteraciones,error_cambio_iteracion,residuo_funcion,tiempo_ms
+Bisección,6.788655,20.366,31,9.31e-09,2.53e-07,0.238
+Newton-Raphson,6.788655,20.366,6,1.60e-14,1.78e-14,0.1126

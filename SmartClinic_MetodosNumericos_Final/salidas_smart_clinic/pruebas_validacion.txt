@@ -1,0 +1,76 @@
+=== SMART CLINIC — MENÚ PRINCIPAL (CORTE 3 / ENTREGA FINAL) ===
+1. Ejecutar simulación completa — Escenario BAJO
+2. Ejecutar simulación completa — Escenario VARIABLE (SIMULADO)
+3. Ejecutar simulación completa — Escenario ALTO (Sobrecarga)
+4. Probar solo Sistemas Lineales
+5. Probar solo Ecuaciones No Lineales
+6. Probar solo Ajuste e Integración
+7. Abrir interfaz gráfica (ventana de resumen y gráficas)
+8. Ejecutar pruebas de validación y convergencia
+9. Salir
+Selecciona una opción: 
+=== PRUEBAS DE VALIDACIÓN SMARTCLINIC ===
+
+[1] SISTEMAS LINEALES: comparación contra NumPy (solo referencia)
+Solución de referencia: [6.75   3.1875 1.6875]
+Matriz estrictamente diagonalmente dominante: False
+Radio espectral Jacobi=0.333333; Gauss-Seidel=0.235702 (ambos < 1: convergen)
+Tolerancia | Método | Iteraciones | Error absoluto | Error relativo | Residuo
+1e-04 | Jacobi | 12 | 3.079e-05 | 4.024e-06 | 1.160e-04
+1e-04 | Gauss-Seidel | 9 | 6.280e-06 | 8.206e-07 | 2.006e-05
+1e-06 | Jacobi | 16 | 3.802e-07 | 4.968e-08 | 1.432e-06
+1e-06 | Gauss-Seidel | 12 | 1.339e-07 | 1.750e-08 | 2.338e-07
+1e-08 | Jacobi | 21 | 1.265e-09 | 1.653e-10 | 5.284e-09
+1e-08 | Gauss-Seidel | 15 | 2.841e-09 | 3.712e-10 | 4.284e-09
+1e-10 | Jacobi | 25 | 1.561e-11 | 2.040e-12 | 6.524e-11
+1e-10 | Gauss-Seidel | 18 | 4.493e-11 | 5.871e-12 | 7.280e-11
+
+[2] ECUACIONES NO LINEALES: residuo y espera calculada con Erlang C
+Escenario | Método | mu por puesto | Capacidad | Iter. | Residuo | Wq (min)
+Bajo | biseccion | 3.31934973 | 9.9580 | 31 | 1.16e-07 | 20.000000
+Bajo | newton_raphson | 3.31934973 | 9.9580 | 5 | 3.20e-14 | 20.000000
+Variable | biseccion | 6.78865490 | 20.3660 | 31 | 2.53e-07 | 20.000000
+Variable | newton_raphson | 6.78865491 | 20.3660 | 6 | 1.78e-14 | 20.000000
+Alto | biseccion | 7.47036276 | 22.4111 | 31 | 2.13e-07 | 20.000000
+Alto | newton_raphson | 7.47036275 | 22.4111 | 6 | 3.20e-14 | 20.000000
+
+[3] MÍNIMOS CUADRADOS: comparación con numpy.linalg.lstsq (solo referencia)
+Escenario | R² | RMSE | Diferencia máxima en predicciones
+Bajo | 0.952381 | 0.243975 | 1.066e-14
+Variable | 0.612245 | 2.329929 | 1.599e-14
+Alto | 0.920635 | 0.345033 | 1.421e-14
+
+[4] INTEGRACIÓN: integral exacta de x^2 en [0,2] = 2.666666666667
+n | Trapecio | Error T | Simpson 1/3 | Error S
+4 | 2.750000000000 | 8.333e-02 | 2.666666666667 | 0.000e+00
+8 | 2.687500000000 | 2.083e-02 | 2.666666666667 | 0.000e+00
+16 | 2.671875000000 | 5.208e-03 | 2.666666666667 | 0.000e+00
+32 | 2.667968750000 | 1.302e-03 | 2.666666666667 | 0.000e+00
+
+[5] EDO: y'=-2y, y(0)=1; valor exacto en t=1 = 0.135335283237
+h | Euler | Error Euler | RK4 | Error RK4
+0.200 | 0.077760000000 | 5.758e-02 | 0.135416014628 | 8.073e-05
+0.100 | 0.107374182400 | 2.796e-02 | 0.135339548431 | 4.265e-06
+0.050 | 0.121576654591 | 1.376e-02 | 0.135335528422 | 2.452e-07
+0.025 | 0.128512156565 | 6.823e-03 | 0.135335297934 | 1.470e-08
+Al reducir h a la mitad, Euler debe reducir el error aproximadamente por 2 y RK4 por 16 en este caso suave.
+
+[6] MONTE CARLO: sensibilidad al número de jornadas simuladas
+Corridas | Fila media hora 6 | Ancho IC aprox. 95% | Fila media hora 8
+100 | 7.4300 | 1.9820 | 1.9300
+200 | 7.0550 | 1.4780 | 1.7700
+1000 | 7.2900 | 0.6503 | 1.7990
+5000 | 7.2672 | 0.2968 | 1.7380
+
+Nota: IC aproximado para la media de la fila; las medias no tienen que variar monótonamente.
+=== SMART CLINIC — MENÚ PRINCIPAL (CORTE 3 / ENTREGA FINAL) ===
+1. Ejecutar simulación completa — Escenario BAJO
+2. Ejecutar simulación completa — Escenario VARIABLE (SIMULADO)
+3. Ejecutar simulación completa — Escenario ALTO (Sobrecarga)
+4. Probar solo Sistemas Lineales
+5. Probar solo Ecuaciones No Lineales
+6. Probar solo Ajuste e Integración
+7. Abrir interfaz gráfica (ventana de resumen y gráficas)
+8. Ejecutar pruebas de validación y convergencia
+9. Salir
+Selecciona una opción: ¡Mucho éxito en la entrega final y sustentación!

@@ -1,0 +1,255 @@
+=== SMART CLINIC — MENÚ PRINCIPAL (CORTE 3 / ENTREGA FINAL) ===
+1. Ejecutar simulación completa — Escenario BAJO
+2. Ejecutar simulación completa — Escenario VARIABLE (SIMULADO)
+3. Ejecutar simulación completa — Escenario ALTO (Sobrecarga)
+4. Probar solo Sistemas Lineales
+5. Probar solo Ecuaciones No Lineales
+6. Probar solo Ajuste e Integración
+7. Abrir interfaz gráfica (ventana de resumen y gráficas)
+8. Ejecutar pruebas de validación y convergencia
+9. Salir
+Selecciona una opción: 
+================================================================================
+   SMART CLINIC — EJECUCIÓN INTEGRADA | ESCENARIO: BAJO
+================================================================================
+
+[1] SISTEMAS LINEALES (Directos e Iterativos)
+    - Gauss           : x = [6.75  3.188 1.688] | Iter: Directo | Err: 2.22e-16
+    - Gauss-Jordan    : x = [6.75  3.188 1.688] | Iter: Directo | Err: 2.22e-16
+    - Factorización LU: x = [6.75  3.188 1.688] | Iter: Directo | Err: 2.22e-16
+    - Jacobi          : x = [6.75  3.188 1.688] | Iter: 21      | Err: 1.26e-09
+    - Gauss-Seidel    : x = [6.75  3.187 1.687] | Iter: 15      | Err: 2.84e-09
+
+[2] ECUACIONES NO LINEALES (Capacidad crítica para W_max = 20 min)
+    - Bisección       : μ* = 3.3193 pac/h/func (Cap. 9.96 pac/h) | Iter: 31 | Err: 9.31e-09
+    - Newton-Raphson  : μ* = 3.3193 pac/h/func (Cap. 9.96 pac/h) | Iter: 5 | Err: 1.24e-10
+
+[3] MÍNIMOS CUADRADOS E INTEGRACIÓN NUMÉRICA
+    - Ajuste cuadrático λ(t): R² = 0.9524, RMSE = 0.2440 pac/h
+    - Pacientes estimados (8h): Trapecio = 51.84 | Simpson 1/3 = 51.84 | Ref. discreta = 52.00
+
+[4] EDOs (EULER vs. RK4) Y SIMULACIÓN MONTE CARLO
+    - Fila máxima Euler: 0.00 pac | Fila final: 0.00 | Err ref.: 0.0000
+    - Fila máxima RK4  : 0.00 pac | Fila final: 0.00 | Err ref.: 0.00e+00
+    - Espera máxima aprox. W=P/lambda (Little): 0.00 min
+    - Fila promedio Monte Carlo (5.000 jornadas), hora 8: 0.00 pac
+
+[5] ARCHIVOS GENERADOS EN 'salidas_smart_clinic/'
+    - lineales_csv: salidas_smart_clinic/tabla_metodos_lineales.csv
+    - no_lineales_csv: salidas_smart_clinic/tabla_metodos_no_lineales_bajo.csv
+    - integracion_csv: salidas_smart_clinic/tabla_ajuste_integracion_bajo.csv
+    - convergencia_iterativos: salidas_smart_clinic/01_convergencia_iterativos.png
+    - ajuste_lambda: salidas_smart_clinic/02_ajuste_lambda_bajo.png
+    - edos_comparacion: salidas_smart_clinic/03_edos_euler_rk4_bajo.png
+    - monte_carlo: salidas_smart_clinic/04_monte_carlo_bajo.png
+================================================================================
+
+=== SMART CLINIC — MENÚ PRINCIPAL (CORTE 3 / ENTREGA FINAL) ===
+1. Ejecutar simulación completa — Escenario BAJO
+2. Ejecutar simulación completa — Escenario VARIABLE (SIMULADO)
+3. Ejecutar simulación completa — Escenario ALTO (Sobrecarga)
+4. Probar solo Sistemas Lineales
+5. Probar solo Ecuaciones No Lineales
+6. Probar solo Ajuste e Integración
+7. Abrir interfaz gráfica (ventana de resumen y gráficas)
+8. Ejecutar pruebas de validación y convergencia
+9. Salir
+Selecciona una opción: 
+================================================================================
+   SMART CLINIC — EJECUCIÓN INTEGRADA | ESCENARIO: VARIABLE
+================================================================================
+
+[1] SISTEMAS LINEALES (Directos e Iterativos)
+    - Gauss           : x = [6.75  3.188 1.688] | Iter: Directo | Err: 2.22e-16
+    - Gauss-Jordan    : x = [6.75  3.188 1.688] | Iter: Directo | Err: 2.22e-16
+    - Factorización LU: x = [6.75  3.188 1.688] | Iter: Directo | Err: 2.22e-16
+    - Jacobi          : x = [6.75  3.188 1.688] | Iter: 21      | Err: 1.26e-09
+    - Gauss-Seidel    : x = [6.75  3.187 1.687] | Iter: 15      | Err: 2.84e-09
+
+[2] ECUACIONES NO LINEALES (Capacidad crítica para W_max = 20 min)
+    - Bisección       : μ* = 6.7887 pac/h/func (Cap. 20.37 pac/h) | Iter: 31 | Err: 9.31e-09
+    - Newton-Raphson  : μ* = 6.7887 pac/h/func (Cap. 20.37 pac/h) | Iter: 6 | Err: 1.60e-14
+
+[3] MÍNIMOS CUADRADOS E INTEGRACIÓN NUMÉRICA
+    - Ajuste cuadrático λ(t): R² = 0.6122, RMSE = 2.3299 pac/h
+    - Pacientes estimados (8h): Trapecio = 95.61 | Simpson 1/3 = 95.62 | Ref. discreta = 96.00
+
+[4] EDOs (EULER vs. RK4) Y SIMULACIÓN MONTE CARLO
+    - Fila máxima Euler: 6.00 pac | Fila final: 0.00 | Err ref.: 0.0000
+    - Fila máxima RK4  : 6.00 pac | Fila final: 0.00 | Err ref.: 5.05e-13
+    - Espera máxima aprox. W=P/lambda (Little): 36.00 min
+    - Fila promedio Monte Carlo (5.000 jornadas), hora 8: 1.74 pac
+
+[5] ARCHIVOS GENERADOS EN 'salidas_smart_clinic/'
+    - lineales_csv: salidas_smart_clinic/tabla_metodos_lineales.csv
+    - no_lineales_csv: salidas_smart_clinic/tabla_metodos_no_lineales_variable.csv
+    - integracion_csv: salidas_smart_clinic/tabla_ajuste_integracion_variable.csv
+    - convergencia_iterativos: salidas_smart_clinic/01_convergencia_iterativos.png
+    - ajuste_lambda: salidas_smart_clinic/02_ajuste_lambda_variable.png
+    - edos_comparacion: salidas_smart_clinic/03_edos_euler_rk4_variable.png
+    - monte_carlo: salidas_smart_clinic/04_monte_carlo_variable.png
+================================================================================
+
+=== SMART CLINIC — MENÚ PRINCIPAL (CORTE 3 / ENTREGA FINAL) ===
+1. Ejecutar simulación completa — Escenario BAJO
+2. Ejecutar simulación completa — Escenario VARIABLE (SIMULADO)
+3. Ejecutar simulación completa — Escenario ALTO (Sobrecarga)
+4. Probar solo Sistemas Lineales
+5. Probar solo Ecuaciones No Lineales
+6. Probar solo Ajuste e Integración
+7. Abrir interfaz gráfica (ventana de resumen y gráficas)
+8. Ejecutar pruebas de validación y convergencia
+9. Salir
+Selecciona una opción: 
+================================================================================
+   SMART CLINIC — EJECUCIÓN INTEGRADA | ESCENARIO: ALTO
+================================================================================
+
+[1] SISTEMAS LINEALES (Directos e Iterativos)
+    - Gauss           : x = [6.75  3.188 1.688] | Iter: Directo | Err: 2.22e-16
+    - Gauss-Jordan    : x = [6.75  3.188 1.688] | Iter: Directo | Err: 2.22e-16
+    - Factorización LU: x = [6.75  3.188 1.688] | Iter: Directo | Err: 2.22e-16
+    - Jacobi          : x = [6.75  3.188 1.688] | Iter: 21      | Err: 1.26e-09
+    - Gauss-Seidel    : x = [6.75  3.187 1.687] | Iter: 15      | Err: 2.84e-09
+
+[2] ECUACIONES NO LINEALES (Capacidad crítica para W_max = 20 min)
+    - Bisección       : μ* = 7.4704 pac/h/func (Cap. 22.41 pac/h) | Iter: 31 | Err: 9.31e-09
+    - Newton-Raphson  : μ* = 7.4704 pac/h/func (Cap. 22.41 pac/h) | Iter: 6 | Err: 4.00e-14
+
+[3] MÍNIMOS CUADRADOS E INTEGRACIÓN NUMÉRICA
+    - Ajuste cuadrático λ(t): R² = 0.9206, RMSE = 0.3450 pac/h
+    - Pacientes estimados (8h): Trapecio = 143.84 | Simpson 1/3 = 143.84 | Ref. discreta = 144.00
+
+[4] EDOs (EULER vs. RK4) Y SIMULACIÓN MONTE CARLO
+    - Fila máxima Euler: 24.00 pac | Fila final: 24.00 | Err ref.: 0.0000
+    - Fila máxima RK4  : 24.00 pac | Fila final: 24.00 | Err ref.: 3.41e-13
+    - Espera máxima aprox. W=P/lambda (Little): 84.71 min
+    - Fila promedio Monte Carlo (5.000 jornadas), hora 8: 25.83 pac
+
+[5] ARCHIVOS GENERADOS EN 'salidas_smart_clinic/'
+    - lineales_csv: salidas_smart_clinic/tabla_metodos_lineales.csv
+    - no_lineales_csv: salidas_smart_clinic/tabla_metodos_no_lineales_alto.csv
+    - integracion_csv: salidas_smart_clinic/tabla_ajuste_integracion_alto.csv
+    - convergencia_iterativos: salidas_smart_clinic/01_convergencia_iterativos.png
+    - ajuste_lambda: salidas_smart_clinic/02_ajuste_lambda_alto.png
+    - edos_comparacion: salidas_smart_clinic/03_edos_euler_rk4_alto.png
+    - monte_carlo: salidas_smart_clinic/04_monte_carlo_alto.png
+================================================================================
+
+=== SMART CLINIC — MENÚ PRINCIPAL (CORTE 3 / ENTREGA FINAL) ===
+1. Ejecutar simulación completa — Escenario BAJO
+2. Ejecutar simulación completa — Escenario VARIABLE (SIMULADO)
+3. Ejecutar simulación completa — Escenario ALTO (Sobrecarga)
+4. Probar solo Sistemas Lineales
+5. Probar solo Ecuaciones No Lineales
+6. Probar solo Ajuste e Integración
+7. Abrir interfaz gráfica (ventana de resumen y gráficas)
+8. Ejecutar pruebas de validación y convergencia
+9. Salir
+Selecciona una opción: Gauss -> [6.75   3.1875 1.6875] | Err: 2.22e-16
+Gauss-Jordan -> [6.75   3.1875 1.6875] | Err: 2.22e-16
+Factorización LU -> [6.75   3.1875 1.6875] | Err: 2.22e-16
+Jacobi -> [6.75   3.1875 1.6875] | Err: 1.26e-09
+Gauss-Seidel -> [6.75   3.1875 1.6875] | Err: 2.84e-09
+
+=== SMART CLINIC — MENÚ PRINCIPAL (CORTE 3 / ENTREGA FINAL) ===
+1. Ejecutar simulación completa — Escenario BAJO
+2. Ejecutar simulación completa — Escenario VARIABLE (SIMULADO)
+3. Ejecutar simulación completa — Escenario ALTO (Sobrecarga)
+4. Probar solo Sistemas Lineales
+5. Probar solo Ecuaciones No Lineales
+6. Probar solo Ajuste e Integración
+7. Abrir interfaz gráfica (ventana de resumen y gráficas)
+8. Ejecutar pruebas de validación y convergencia
+9. Salir
+Selecciona una opción: Bisección mu*: 6.788654899820079 | Iter: 31
+Newton mu*   : 6.788654907951742 | Iter: 6
+
+=== SMART CLINIC — MENÚ PRINCIPAL (CORTE 3 / ENTREGA FINAL) ===
+1. Ejecutar simulación completa — Escenario BAJO
+2. Ejecutar simulación completa — Escenario VARIABLE (SIMULADO)
+3. Ejecutar simulación completa — Escenario ALTO (Sobrecarga)
+4. Probar solo Sistemas Lineales
+5. Probar solo Ecuaciones No Lineales
+6. Probar solo Ajuste e Integración
+7. Abrir interfaz gráfica (ventana de resumen y gráficas)
+8. Ejecutar pruebas de validación y convergencia
+9. Salir
+Selecciona una opción: R²: 0.6122 | Trapecio: 95.61 | Simpson: 95.62
+
+=== SMART CLINIC — MENÚ PRINCIPAL (CORTE 3 / ENTREGA FINAL) ===
+1. Ejecutar simulación completa — Escenario BAJO
+2. Ejecutar simulación completa — Escenario VARIABLE (SIMULADO)
+3. Ejecutar simulación completa — Escenario ALTO (Sobrecarga)
+4. Probar solo Sistemas Lineales
+5. Probar solo Ecuaciones No Lineales
+6. Probar solo Ajuste e Integración
+7. Abrir interfaz gráfica (ventana de resumen y gráficas)
+8. Ejecutar pruebas de validación y convergencia
+9. Salir
+Selecciona una opción: 
+=== PRUEBAS DE VALIDACIÓN SMARTCLINIC ===
+
+[1] SISTEMAS LINEALES: comparación contra NumPy (solo referencia)
+Solución de referencia: [6.75   3.1875 1.6875]
+Matriz estrictamente diagonalmente dominante: False
+Radio espectral Jacobi=0.333333; Gauss-Seidel=0.235702 (ambos < 1: convergen)
+Tolerancia | Método | Iteraciones | Error absoluto | Error relativo | Residuo
+1e-04 | Jacobi | 12 | 3.079e-05 | 4.024e-06 | 1.160e-04
+1e-04 | Gauss-Seidel | 9 | 6.280e-06 | 8.206e-07 | 2.006e-05
+1e-06 | Jacobi | 16 | 3.802e-07 | 4.968e-08 | 1.432e-06
+1e-06 | Gauss-Seidel | 12 | 1.339e-07 | 1.750e-08 | 2.338e-07
+1e-08 | Jacobi | 21 | 1.265e-09 | 1.653e-10 | 5.284e-09
+1e-08 | Gauss-Seidel | 15 | 2.841e-09 | 3.712e-10 | 4.284e-09
+1e-10 | Jacobi | 25 | 1.561e-11 | 2.040e-12 | 6.524e-11
+1e-10 | Gauss-Seidel | 18 | 4.493e-11 | 5.871e-12 | 7.280e-11
+
+[2] ECUACIONES NO LINEALES: residuo y espera calculada con Erlang C
+Escenario | Método | mu por puesto | Capacidad | Iter. | Residuo | Wq (min)
+Bajo | biseccion | 3.31934973 | 9.9580 | 31 | 1.16e-07 | 20.000000
+Bajo | newton_raphson | 3.31934973 | 9.9580 | 5 | 3.20e-14 | 20.000000
+Variable | biseccion | 6.78865490 | 20.3660 | 31 | 2.53e-07 | 20.000000
+Variable | newton_raphson | 6.78865491 | 20.3660 | 6 | 1.78e-14 | 20.000000
+Alto | biseccion | 7.47036276 | 22.4111 | 31 | 2.13e-07 | 20.000000
+Alto | newton_raphson | 7.47036275 | 22.4111 | 6 | 3.20e-14 | 20.000000
+
+[3] MÍNIMOS CUADRADOS: comparación con numpy.linalg.lstsq (solo referencia)
+Escenario | R² | RMSE | Diferencia máxima en predicciones
+Bajo | 0.952381 | 0.243975 | 1.066e-14
+Variable | 0.612245 | 2.329929 | 1.599e-14
+Alto | 0.920635 | 0.345033 | 1.421e-14
+
+[4] INTEGRACIÓN: integral exacta de x^2 en [0,2] = 2.666666666667
+n | Trapecio | Error T | Simpson 1/3 | Error S
+4 | 2.750000000000 | 8.333e-02 | 2.666666666667 | 0.000e+00
+8 | 2.687500000000 | 2.083e-02 | 2.666666666667 | 0.000e+00
+16 | 2.671875000000 | 5.208e-03 | 2.666666666667 | 0.000e+00
+32 | 2.667968750000 | 1.302e-03 | 2.666666666667 | 0.000e+00
+
+[5] EDO: y'=-2y, y(0)=1; valor exacto en t=1 = 0.135335283237
+h | Euler | Error Euler | RK4 | Error RK4
+0.200 | 0.077760000000 | 5.758e-02 | 0.135416014628 | 8.073e-05
+0.100 | 0.107374182400 | 2.796e-02 | 0.135339548431 | 4.265e-06
+0.050 | 0.121576654591 | 1.376e-02 | 0.135335528422 | 2.452e-07
+0.025 | 0.128512156565 | 6.823e-03 | 0.135335297934 | 1.470e-08
+Al reducir h a la mitad, Euler debe reducir el error aproximadamente por 2 y RK4 por 16 en este caso suave.
+
+[6] MONTE CARLO: sensibilidad al número de jornadas simuladas
+Corridas | Fila media hora 6 | Ancho IC aprox. 95% | Fila media hora 8
+100 | 7.4300 | 1.9820 | 1.9300
+200 | 7.0550 | 1.4780 | 1.7700
+1000 | 7.2900 | 0.6503 | 1.7990
+5000 | 7.2672 | 0.2968 | 1.7380
+
+Nota: IC aproximado para la media de la fila; las medias no tienen que variar monótonamente.
+=== SMART CLINIC — MENÚ PRINCIPAL (CORTE 3 / ENTREGA FINAL) ===
+1. Ejecutar simulación completa — Escenario BAJO
+2. Ejecutar simulación completa — Escenario VARIABLE (SIMULADO)
+3. Ejecutar simulación completa — Escenario ALTO (Sobrecarga)
+4. Probar solo Sistemas Lineales
+5. Probar solo Ecuaciones No Lineales
+6. Probar solo Ajuste e Integración
+7. Abrir interfaz gráfica (ventana de resumen y gráficas)
+8. Ejecutar pruebas de validación y convergencia
+9. Salir
+Selecciona una opción: ¡Mucho éxito en la entrega final y sustentación!

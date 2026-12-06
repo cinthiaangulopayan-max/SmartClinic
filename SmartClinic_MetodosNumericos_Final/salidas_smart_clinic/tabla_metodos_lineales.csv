@@ -1,0 +1,6 @@
+metodo,x1_recepcion,x2_triage,x3_consulta,iteraciones,error_absoluto,error_relativo,tiempo_ms
+Gauss,6.75,3.1875,1.6875,Directo,0.00e+00,0.00e+00,0.2048
+Gauss-Jordan,6.75,3.1875,1.6875,Directo,0.00e+00,0.00e+00,0.1876
+Factorización LU,6.75,3.1875,1.6875,Directo,0.00e+00,0.00e+00,0.11
+Jacobi,6.75,3.1875,1.6875,21,1.26e-09,1.65e-10,1.0847
+Gauss-Seidel,6.75,3.1875,1.6875,15,2.84e-09,3.71e-10,0.9158
